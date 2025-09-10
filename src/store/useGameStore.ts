@@ -50,7 +50,7 @@ function calculateWinner(squares: (string | null)[]) {
 
 export const useGameStore = create<GameState>()(
   persist(
-    (set, get) => ({
+    (set) => ({
       squares: Array(9).fill(null),
       xIsNext: true,
       isRunning: true,
